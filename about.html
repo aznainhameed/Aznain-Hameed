@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About || Aznain Hameed</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+body{
+  background:#071a2c;
+  color:white;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 8%;
+  background:#0a1e33;
+  flex-wrap:wrap;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:700;
+  color:#4aa8ff;
+}
+
+nav{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:#bcd3e6;
+  text-decoration:none;
+  font-weight:500;
+}
+
+nav a:hover{
+  color:#4aa8ff;
+}
+
+/* HERO */
+.about-hero{
+  text-align:center;
+  padding:80px 8%;
+}
+
+.about-hero h1{
+  font-size:42px;
+}
+
+.about-hero span{
+  color:#4aa8ff;
+}
+
+.about-hero p{
+  max-width:800px;
+  margin:20px auto;
+  color:#bcd3e6;
+  line-height:1.7;
+}
+
+/* PROJECTS */
+.projects{
+  padding:70px 8%;
+}
+
+.projects h2{
+  text-align:center;
+  color:#4aa8ff;
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.projects p{
+  text-align:center;
+  color:#bcd3e6;
+  margin-bottom:40px;
+}
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.project-card{
+  background:#0a1e33;
+  border-radius:15px;
+  overflow:hidden;
+  transition:0.3s;
+}
+
+.project-card:hover{
+  transform:translateY(-8px);
+}
+
+.project-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.project-content{
+  padding:20px;
+}
+
+.project-content h3{
+  color:#4aa8ff;
+  margin-bottom:10px;
+}
+
+.project-content p{
+  color:#bcd3e6;
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* FOOTER */
+footer{
+  background:#0a1e33;
+  padding:40px 8%;
+  margin-top:60px;
+}
+
+.footer-container{
+  display:flex;
+  justify-content:space-between;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.footer-box{
+  flex:1;
+  min-width:250px;
+}
+
+.footer-box h3{
+  color:#4aa8ff;
+  margin-bottom:15px;
+}
+
+.footer-box p,
+.footer-box a{
+  color:#bcd3e6;
+  font-size:15px;
+  text-decoration:none;
+}
+
+.footer-box a:hover{
+  color:#4aa8ff;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:30px;
+  padding-top:15px;
+  border-top:1px solid #123456;
+  font-size:14px;
+  color:#bcd3e6;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  header{
+    text-align:center;
+    gap:15px;
+  }
+  nav{
+    justify-content:center;
+  }
+  .about-hero h1{
+    font-size:32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">Aznain Hameed</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html" style="color:#4aa8ff;">About</a>
+    <a href="services.html">Services</a>
+    <a href="project.html">Project</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="about-hero">
+  <h1>About <span>My Work</span></h1>
+  <p>
+    Discover some of my best SEO, content writing, and web design projects
+    that showcase my skills, creativity, and results-driven mindset.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <h2>Featured Projects</h2>
+  <p>Real projects that delivered real growth</p>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ-pMMcOodhk5u7pM7ACWfyrVUgljPIMIt3Q&s">
+      <div class="project-content">
+        <h3>SEO Optimization</h3>
+        <p>Boosted organic traffic by 300% for an e-commerce fashion brand using advanced SEO strategies.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg">
+      <div class="project-content">
+        <h3>Portfolio Website</h3>
+        <p>Designed a clean, responsive personal website to enhance online branding and visibility.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://www.logical-inc.com/wp-content/uploads/LogicalBlog-ContentStrategy.webp">
+      <div class="project-content">
+        <h3>Content Strategy</h3>
+        <p>Created a full content plan that increased engagement and improved keyword rankings.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>About Me</h3>
+      <p>SEO Expert, Content Writer & Web Designer helping brands grow digitally.</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Services</h3>
+      <p>SEO Optimization</p>
+      <p>Content Writing</p>
+      <p>Web Design</p>
+      <p>AdSense Approval</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: aznainhameed@gmail.com</p>
+      <p>Phone: +92 306 0085141</p>
+      <p><a href="https://www.linkedin.com/in/aznain-hameed-500951226/" target="_blank">LinkedIn Profile</a></p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Aznain Hameed. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>

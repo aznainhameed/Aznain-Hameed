@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home || Aznain Hameed</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #071a2c;
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #0a1e33;
+            flex-wrap: wrap;
+        }
+
+        header .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: #4aa8ff;
+        }
+
+        header nav {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: #bcd3e6;
+            font-weight: 500;
+        }
+
+        header nav a:hover {
+            color: #4aa8ff;
+        }
+
+        .talk-btn {
+            padding: 10px 25px;
+            background: #4aa8ff;
+            border: none;
+            color: white;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 70px 8%;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .hero-text h1 {
+            font-size: 55px;
+            line-height: 1.1;
+        }
+
+        .hero-text span {
+            color: #4aa8ff;
+        }
+
+        .hero-text h2 {
+            font-size: 35px;
+            margin-top: 10px;
+        }
+
+        .hero-text p {
+            margin: 20px 0;
+            color: #bcd3e6;
+            line-height: 1.6;
+        }
+
+        .contact-btn {
+            background: #4aa8ff;
+            padding: 12px 30px;
+            border-radius: 25px;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        .hero-img img {
+            width: 350px;
+            max-width: 100%;
+            border-radius: 50%;
+        }
+
+        /* SECTIONS */
+        section.info {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        section.info h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #4aa8ff;
+        }
+
+        section.info p {
+            max-width: 900px;
+            margin: auto;
+            color: #bcd3e6;
+            line-height: 1.7;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0a1e33;
+            padding: 40px 8%;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-box {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-box h3 {
+            color: #4aa8ff;
+            margin-bottom: 15px;
+        }
+
+        .footer-box p,
+        .footer-box a {
+            color: #bcd3e6;
+            font-size: 15px;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-box a:hover {
+            color: #4aa8ff;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #123456;
+            color: #bcd3e6;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 42px;
+            }
+
+            .hero-text h2 {
+                font-size: 28px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                text-align: center;
+                gap: 15px;
+            }
+
+            header nav {
+                justify-content: center;
+            }
+
+            .hero-text h1 {
+                font-size: 32px;
+            }
+
+            .hero-text h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">Aznain Hameed</div>
+
+    <nav>
+        <a href="index.html" style="color:#4aa8ff;">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">services</a>
+        <a href="project.html">Project</a>
+    </nav>
+
+    <a href="https://wa.me/923060085141" target="_blank">
+        <button class="talk-btn">LET'S TALK</button>
+    </a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm <span>Aznain Hameed</span></h1>
+        <h2>SEO Expert | Content Writer | Web Designer</h2>
+
+        <p>
+            Helping businesses grow through strategic SEO, powerful content,
+            and modern web design that converts visitors into customers.
+        </p>
+
+        <a href="#services">
+            <button class="contact-btn">Explore My Work</button>
+        </a>
+    </div>
+
+    <div class="hero-img">
+        <img src="dp.png" alt="Aznain Hameed">
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="info" id="about">
+    <h2>My Journey</h2>
+    <p>
+        With over 3 years of experience in digital marketing, I specialize in SEO,
+        content strategy, and helping brands connect authentically with their audience.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section class="info" id="services">
+    <h2>My Mission</h2>
+    <p>
+        To help brands build authentic connections with content that educates,
+        inspires, and converts — using the latest SEO trends and strategies.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="info" id="contact">
+    <h2>Contact Me</h2>
+    <p>
+        Have a project or want to collaborate?
+        Let’s connect directly on WhatsApp.
+    </p><br>
+
+    <a href="https://wa.me/923060085141" target="_blank">
+        <button class="contact-btn">Contact via WhatsApp</button>
+    </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>About Me</h3>
+            <p>Professional SEO Expert, Content Writer, and Web Designer helping businesses grow online.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Services</h3>
+            <p>SEO Optimization</p>
+            <p>Content Writing</p>
+            <p>Web Design</p>
+            <p>AdSense Approval</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+            <p>Email: aznainhameed@gmail.com</p>
+            <p>Phone: +92 306 0085141</p>
+            <p><a href="https://www.linkedin.com/in/aznain-hameed-500951226/" target="_blank">LinkedIn Profile</a></p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Aznain Hameed. All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>

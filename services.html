@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services || Aznain Hameed</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+body{
+  background:#071a2c;
+  color:white;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 8%;
+  background:#0a1e33;
+  flex-wrap:wrap;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:700;
+  color:#4aa8ff;
+}
+
+nav{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:#bcd3e6;
+  text-decoration:none;
+  font-weight:500;
+}
+
+nav a:hover{
+  color:#4aa8ff;
+}
+
+/* HERO */
+.services-hero{
+  text-align:center;
+  padding:80px 8%;
+}
+
+.services-hero h1{
+  font-size:42px;
+}
+
+.services-hero span{
+  color:#4aa8ff;
+}
+
+.services-hero p{
+  max-width:800px;
+  margin:20px auto;
+  color:#bcd3e6;
+  line-height:1.7;
+}
+
+/* SERVICES GRID */
+.services{
+  padding:70px 8%;
+}
+
+.services h2{
+  text-align:center;
+  color:#4aa8ff;
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.services p{
+  text-align:center;
+  color:#bcd3e6;
+  margin-bottom:40px;
+}
+
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.service-card{
+  background:#0a1e33;
+  border-radius:15px;
+  overflow:hidden;
+  transition:0.3s;
+}
+
+.service-card:hover{
+  transform:translateY(-8px);
+}
+
+.service-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.service-content{
+  padding:20px;
+}
+
+.service-content h3{
+  color:#4aa8ff;
+  margin-bottom:10px;
+}
+
+.service-content p{
+  color:#bcd3e6;
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* CTA */
+.cta{
+  background:#0a1e33;
+  margin:80px 8%;
+  border-radius:20px;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.cta h2{
+  color:#4aa8ff;
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+.cta p{
+  color:#bcd3e6;
+  max-width:700px;
+  margin:0 auto 25px;
+}
+
+.cta a{
+  display:inline-block;
+  background:#4aa8ff;
+  color:white;
+  padding:12px 30px;
+  border-radius:25px;
+  text-decoration:none;
+  font-weight:500;
+}
+
+/* FOOTER */
+footer{
+  background:#0a1e33;
+  padding:40px 8%;
+  margin-top:60px;
+}
+
+.footer-container{
+  display:flex;
+  justify-content:space-between;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.footer-box{
+  flex:1;
+  min-width:250px;
+}
+
+.footer-box h3{
+  color:#4aa8ff;
+  margin-bottom:15px;
+}
+
+.footer-box p,
+.footer-box a{
+  color:#bcd3e6;
+  font-size:15px;
+  text-decoration:none;
+}
+
+.footer-box a:hover{
+  color:#4aa8ff;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:30px;
+  padding-top:15px;
+  border-top:1px solid #123456;
+  font-size:14px;
+  color:#bcd3e6;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  header{
+    text-align:center;
+    gap:15px;
+  }
+  nav{
+    justify-content:center;
+  }
+  .services-hero h1{
+    font-size:32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">Aznain Hameed</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html" style="color:#4aa8ff;">Services</a>
+    <a href="project.html">Project</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="services-hero">
+  <h1><span>SEO</span> Services</h1>
+  <p>
+    Boost your online visibility and drive more organic traffic
+    with proven SEO strategies that deliver real results.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <h2>What I Offer</h2>
+  <p>Complete SEO solutions tailored for your business growth</p>
+
+  <div class="service-grid">
+
+    <div class="service-card">
+      <img src="https://i0.wp.com/www.shoutmeloud.com/wp-content/uploads/2020/07/keyword-research-for-seo.jpeg">
+      <div class="service-content">
+        <h3>Keyword Research</h3>
+        <p>Identifying high-impact keywords that increase rankings and attract the right audience.</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240124121809/on-page-seo.jpeg">
+      <div class="service-content">
+        <h3>On-Page SEO</h3>
+        <p>Optimizing content, headings, and structure for better visibility and user experience.</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <img src="https://seotesting.com/wp-content/uploads/2024/04/Off-Page-SEO.jpeg">
+      <div class="service-content">
+        <h3>Off-Page SEO</h3>
+        <p>Building high-quality backlinks to strengthen authority and brand trust.</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <img src="https://www.hurix.com/wp-content/uploads/2019/06/7-Highly-Effective-Tips-on-Technical-SEO-2.jpg">
+      <div class="service-content">
+        <h3>Technical SEO</h3>
+        <p>Improving site speed, indexing, mobile usability, and overall site health.</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <img src="https://mikekhorev.com/wp-content/uploads/2019/03/Local_seo_banner-3.png">
+      <div class="service-content">
+        <h3>Local SEO</h3>
+        <p>Helping local businesses dominate Google Maps and local search results.</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <img src="https://www.pixartprinting.co.uk/blog/wp-content/uploads/2022/11/seo-audit.jpg">
+      <div class="service-content">
+        <h3>SEO Audit</h3>
+        <p>Complete website analysis to uncover growth opportunities and fix SEO issues.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+  <h2>Ready to Rank Higher?</h2>
+  <p>
+    Let’s work together to increase your traffic, visibility,
+    and conversions through powerful SEO.
+  </p>
+  <a href="https://wa.me/923060085141" target="_blank">Get in Touch</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>About Me</h3>
+      <p>SEO Expert, Content Writer & Web Designer helping businesses grow online.</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Services</h3>
+      <p>SEO Optimization</p>
+      <p>Content Writing</p>
+      <p>Web Design</p>
+      <p>AdSense Approval</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: aznainhameed@gmail.com</p>
+      <p>Phone: +92 306 0085141</p>
+      <p><a href="https://www.linkedin.com/in/aznain-hameed-500951226/" target="_blank">LinkedIn Profile</a></p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Aznain Hameed. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
